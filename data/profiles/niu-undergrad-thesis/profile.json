@@ -1,0 +1,135 @@
+{
+  "id": "niu-undergrad-thesis",
+  "name": "南京信息工程大学本科毕业论文（设计）默认格式",
+  "source_priority": ["附件9 撰写规范", "附件10 模板", "附件11 参考文献示例"],
+  "template": "template.docx",
+  "page": {
+    "paper": "A4",
+    "width_cm": 21.0,
+    "height_cm": 29.7,
+    "margins_with_header_cm": {
+      "top": 1.75,
+      "bottom": 2.5,
+      "left": 2.5,
+      "right": 2.5
+    },
+    "margins_without_header_cm": {
+      "top": 2.5,
+      "bottom": 2.5,
+      "left": 2.5,
+      "right": 2.5
+    }
+  },
+  "header": {
+    "starts_at": "body",
+    "text": "南京信息工程大学本科毕业论文（设计）",
+    "font": "宋体",
+    "size_pt": 9,
+    "alignment": "center"
+  },
+  "page_numbering": {
+    "front_matter": "roman_upper",
+    "body": "arabic_from_1",
+    "font": "Times New Roman",
+    "size_pt": 9,
+    "position": "bottom_center"
+  },
+  "sections": [
+    "封面",
+    "声明",
+    "中文摘要",
+    "英文摘要",
+    "目录",
+    "正文",
+    "参考文献",
+    "致谢",
+    "附录",
+    "封底"
+  ],
+  "typography": {
+    "body": {
+      "chinese_font": "宋体",
+      "latin_font": "Times New Roman",
+      "size_pt": 12,
+      "first_line_indent_chars": 2,
+      "line_spacing": 1.5
+    },
+    "headings": {
+      "level_1": {"chinese_font": "黑体", "latin_font": "Times New Roman", "size_pt": 14, "bold": false, "indent": "none"},
+      "level_2": {"chinese_font": "黑体", "latin_font": "Times New Roman", "size_pt": 12, "bold": false, "indent": "none"},
+      "level_3_plus": {"chinese_font": "宋体", "latin_font": "Times New Roman", "size_pt": 12, "bold": false, "indent": "none"}
+    },
+    "abstract": {
+      "zh_label_font": "黑体",
+      "zh_content_font": "楷体",
+      "en_label_font": "Times New Roman",
+      "en_content_font": "Times New Roman",
+      "size_pt": 12,
+      "line_spacing": 1.5
+    },
+    "references": {
+      "title_font": "黑体",
+      "title_size_pt": 14,
+      "zh_font": "宋体",
+      "latin_font": "Times New Roman",
+      "size_pt": 12,
+      "first_line_indent_chars": 0,
+      "line_spacing": 1.5
+    },
+    "acknowledgements": {
+      "title_font": "黑体",
+      "content_zh_font": "楷体",
+      "content_latin_font": "Times New Roman",
+      "size_pt": 12,
+      "first_line_indent_chars": 2,
+      "line_spacing": 1.5
+    },
+    "appendix": {
+      "title_font": "黑体",
+      "content_zh_font": "楷体",
+      "content_latin_font": "Times New Roman",
+      "size_pt": 12,
+      "first_line_indent_chars": 2,
+      "line_spacing": 1.5
+    },
+    "captions": {
+      "font": "宋体",
+      "latin_font": "Times New Roman",
+      "size_pt": 10.5,
+      "alignment": "center"
+    }
+  },
+  "content_rules": {
+    "title_max_zh_chars": 20,
+    "abstract_zh_length": {"min": 150, "max": 350},
+    "keywords_count": {"min": 3, "max": 5},
+    "toc_max_levels": 3,
+    "heading_numbering": {
+      "level_1": "第N章 标题名",
+      "level_2": "N.N 标题名",
+      "level_3": "N.N.N 标题名",
+      "level_4": "N.N.N.N 标题名",
+      "max_auto_fix_level": 4,
+      "require_space_after_number": true,
+      "discouraged_patterns": ["一、", "（一）", "第一节"],
+      "toc_max_levels": 3,
+      "toc_requires_page_break_after": true
+    },
+    "body_min_words": {
+      "science": 10000,
+      "engineering": 15000,
+      "humanities": 8000,
+      "foreign_language_words": 5000,
+      "art_with_work": 4000
+    }
+  },
+  "figures_tables_formulas": {
+    "figure_caption_position": "below",
+    "table_caption_position": "above",
+    "caption_separator": "space",
+    "caption_terminal_punctuation": false,
+    "table_style": "three-line",
+    "formula_numbering": "right_aligned_parentheses_continuous"
+  },
+  "reference_standard": "GB/T 7714-2015"
+}
